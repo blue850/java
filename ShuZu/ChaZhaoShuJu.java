@@ -14,5 +14,6 @@ public class ChaZhaoShuJu {
                 break;
             }
         }if(!flag)System.out.println("数字不存在");
+        sc.close();
     }
 }
